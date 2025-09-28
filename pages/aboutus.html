@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nosotros</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/normalize.css">
+    <link rel="stylesheet" href="../styles/aboutus.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="shortcut icon" href="../assets/favicon.png" type="image/x-icon">
+</head>
+<body>
+    <div class="container-fluid">
+        <h1 class="main-title">Sobre Nosotros</h1>
+        
+        <main id="main">
+            <section class="about-section">
+                <div class="container">
+                    <h2 class="text-center mb-4"><i class="fas fa-star me-2"></i>Nuestra Historia</h2>
+                    <div class="row justify-content-center">
+                        <div class="col-12 col-md-8 col-lg-6">
+                            <div class="card shadow-lg border-0">
+                                <div class="row g-0">
+                                    <div class="col-md-4">
+                                        <div class="d-flex align-items-center justify-content-center h-100 rounded-start" style="min-height: 200px; background: linear-gradient(135deg, #7f068c, #a50ca8); color: white;">
+                                            <div class="text-center">
+                                                <i class="fas fa-ice-cream" style="font-size: 4em; margin-bottom: 15px;"></i>
+                                                <h5 class="mb-0">Heladería</h5>
+                                                <small>Galáctica</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-8">
+                                        <div class="card-body h-100 d-flex flex-column justify-content-center">
+                                            <h5 class="card-title"><i class="fas fa-user-circle me-2"></i>Heladería Galáctica</h5>
+                                            <p class="card-text">¡Bienvenidos a nuestra constelación de sabores! Somos una heladería especializada en crear experiencias únicas con los mejores ingredientes y las combinaciones más deliciosas del universo.</p>
+                                            <p class="card-text">Nuestro compromiso es brindarte momentos dulces y memorables con cada visita.</p>
+                                            <p class="card-text"><small class="text-muted">"Una constelación de sabores"</small></p>
+                                            <div class="d-flex gap-3">
+                                                <a href="#" class="text-decoration-none" title="Síguenos en Instagram">
+                                                    <img src="../assets/instagram.png" alt="Instagram" class="img-fluid" style="width: 25px;">
+                                                </a>
+                                                <a href="#" class="text-decoration-none" title="Contáctanos por WhatsApp">
+                                                    <img src="../assets/whatsapp.svg" alt="WhatsApp" class="img-fluid" style="width: 25px;">
+                                                </a>
+                                                <a href="#" class="text-decoration-none" title="Síguenos en Facebook">
+                                                    <img src="../assets/facebook.png" alt="Facebook" class="img-fluid" style="width: 25px;">
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Sección de contacto  -->
+            <section class="contact-section mt-5">
+                <div class="container">
+                    <h2 class="text-center mb-4"><i class="fas fa-envelope me-2"></i>Contáctanos</h2>
+                    <div class="row justify-content-center">
+                        <div class="col-12 col-md-8 col-lg-6">
+                            <div class="card shadow-lg border-0">
+                                <div class="card-body p-4">
+                                    <form id="contactForm">
+                                        <div class="mb-3">
+                                            <label for="name" class="form-label fw-bold"><i class="fas fa-user me-2"></i>Nombre:</label>
+                                            <input type="text" class="form-control form-control-lg" id="name" name="name" placeholder="Ingresa tu nombre completo" required>
+                                            <div class="invalid-feedback">
+                                                Por favor ingresa tu nombre.
+                                            </div>
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="email" class="form-label fw-bold"><i class="fas fa-envelope me-2"></i>Email:</label>
+                                            <input type="email" class="form-control form-control-lg" id="email" name="email" placeholder="tu@email.com" required>
+                                            <div class="invalid-feedback">
+                                                Por favor ingresa un email válido.
+                                            </div>
+                                        </div>
+                                        <div class="mb-4">
+                                            <label for="message" class="form-label fw-bold"><i class="fas fa-comment me-2"></i>Mensaje:</label>
+                                            <textarea class="form-control form-control-lg" id="message" name="message" rows="4" placeholder="Cuéntanos qué opinas de nuestros productos" required></textarea>
+                                            <div class="invalid-feedback">
+                                                Por favor ingresa tu mensaje.
+                                            </div>
+                                        </div>
+                                        <div class="d-grid">
+                                            <button type="submit" class="btn btn-lg" style="background: #7f068c; color: white;">
+                                                <i class="fas fa-paper-plane me-2"></i>Enviar Mensaje
+                                            </button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    
+        <a href="../index.html" class="fixed-bottom">
+            <div class="card border-0 shadow-sm" style="background: #fff;">
+                <div class="card-body text-center py-2">
+                    <div class="d-flex align-items-center justify-content-center">
+                        <div class="logo-inicio me-2"></div>
+                        <span class="fw-bold"><i class="fas fa-home me-1"></i>Inicio</span>
+                    </div>
+                </div>
+            </div>
+        </a>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../scripts/contact.js"></script>
+</body>
+</html>
